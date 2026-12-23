@@ -5,7 +5,7 @@ import type { Category } from "@/types/project";
 const contactLines = [
   "practicearchitects309@gmail.com  practicearchitects310@gmail.com",
   "+91-8108955171 / +91-9769616171",
-  "Office No. 301, Plot No. 09, Sector-15",
+  "Office No. 310, Plot No. 09, Sector-15",
   "Bhoomi Mall, CBD Belapur, Navi Mumbai - 400614",
 ];
 
